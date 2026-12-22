@@ -1,0 +1,6 @@
+channel,sessions,leads,consults,buyers,repeat_buyers,revenue_90d_inr,lead_rate_pct,consult_rate_of_leads_pct,buy_rate_of_consults_pct,session_to_buyer_pct,repeat_90d_rate_pct,revenue_per_session_inr,revenue_per_buyer_90d_inr
+Vet Referral,1507,942,800,514,256,7059260.53,62.51,84.93,64.25,34.11,49.81,4684.31,13733.97
+Shelter Partner,1106,576,435,248,105,2909237.16,52.08,75.52,57.01,22.42,42.34,2630.41,11730.8
+Google Search,3618,819,485,230,73,2247541.84,22.64,59.22,47.42,6.36,31.74,621.21,9771.92
+Marketplace,2814,551,169,75,14,568525.97,19.58,30.67,44.38,2.67,18.67,202.03,7580.35
+Instagram,5226,788,348,124,28,994630.83,15.08,44.16,35.63,2.37,22.58,190.32,8021.22

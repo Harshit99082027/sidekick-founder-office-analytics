@@ -1,0 +1,5 @@
+channel,orders,gross_inr,net_sales_inr,contribution_inr,leakage_inr,return_rate_pct,avg_discount_pct,contribution_margin_pct,leakage_pct_of_gross
+D2C Website,2794,28758497,23570002.44,8696768.37,1068960.17,5.69,11.03,36.9,3.72
+WhatsApp Sale,498,4766478,3467993.35,1107135.25,453423.94,8.23,17.95,31.92,9.51
+Partner Clinic,1108,11485784,9040390.9,2607646.43,314388.43,6.5,13.99,28.84,2.74
+Marketplace,1600,16311782,11535648.15,1888276.29,1255977.05,7.56,21.17,16.37,7.7
